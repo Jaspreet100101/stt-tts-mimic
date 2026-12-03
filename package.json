@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "groq-sdk": "^1.6.0"
+  }
+  
+}
